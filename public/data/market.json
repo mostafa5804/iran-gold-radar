@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T20:05:16.836778+00:00",
+  "updatedAt": "2026-11-29T01:17:31.108618+00:00",
   "quotes": {
     "dollar": {
       "value": 298700.0,
-      "previous": 292890.0,
+      "previous": 298700.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/price_dollar_rl",
-      "sourceTimeLabel": "19:59:48",
-      "pageTime": "2026-11-28 20:01:56",
-      "fetchedAt": "2026-11-28T20:05:18.271024+00:00",
+      "sourceTimeLabel": "7 آذر",
+      "pageTime": "2026-11-29 01:15:12",
+      "fetchedAt": "2026-11-29T01:17:32.542205+00:00",
       "status": "ok"
     },
     "gold": {
       "value": 26560300.0,
-      "previous": 25797800.0,
+      "previous": 26560300.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/geram18",
-      "sourceTimeLabel": "19:59:57",
-      "pageTime": "2026-11-28 20:03:53",
-      "fetchedAt": "2026-11-28T20:05:18.279463+00:00",
+      "sourceTimeLabel": "7 آذر",
+      "pageTime": "2026-11-29 01:14:07",
+      "fetchedAt": "2026-11-29T01:17:32.683168+00:00",
       "status": "ok"
     },
     "ounce": {
@@ -31,8 +31,8 @@
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/ons",
       "sourceTimeLabel": "6 آذر",
-      "pageTime": "2026-11-28 20:01:30",
-      "fetchedAt": "2026-11-28T20:05:19.653927+00:00",
+      "pageTime": "2026-11-29 01:14:25",
+      "fetchedAt": "2026-11-29T01:17:34.288077+00:00",
       "status": "ok"
     }
   },
@@ -877,6 +877,16 @@
         "source": "TGJU",
         "unit": "IRT",
         "finalObservedAt": "2026-11-27T02:11:41.779133+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "open": 25796700.0,
+        "low": 25796700.0,
+        "high": 26618300.0,
+        "close": 26560300.0,
+        "source": "TGJU",
+        "unit": "IRT",
+        "finalObservedAt": "2026-11-29T01:17:32.539309+00:00"
       }
     ],
     "dollar": [
@@ -2554,5 +2564,11 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    {
+      "asset": "dollar",
+      "kind": "history",
+      "error": "ValueError"
+    }
+  ]
 }
