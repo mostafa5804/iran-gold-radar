@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T01:17:31.108618+00:00",
+  "updatedAt": "2026-11-29T10:25:38.064985+00:00",
   "quotes": {
     "dollar": {
-      "value": 298700.0,
+      "value": 298701.0,
       "previous": 298700.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/price_dollar_rl",
-      "sourceTimeLabel": "7 آذر",
-      "pageTime": "2026-11-29 01:15:12",
-      "fetchedAt": "2026-11-29T01:17:32.542205+00:00",
+      "sourceTimeLabel": "13:48:46",
+      "pageTime": "2026-11-29 10:23:44",
+      "fetchedAt": "2026-11-29T10:25:39.854434+00:00",
       "status": "ok"
     },
     "gold": {
@@ -19,9 +19,9 @@
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/geram18",
-      "sourceTimeLabel": "7 آذر",
-      "pageTime": "2026-11-29 01:14:07",
-      "fetchedAt": "2026-11-29T01:17:32.683168+00:00",
+      "sourceTimeLabel": "13:47:37",
+      "pageTime": "2026-11-29 10:20:18",
+      "fetchedAt": "2026-11-29T10:25:40.058234+00:00",
       "status": "ok"
     },
     "ounce": {
@@ -31,8 +31,8 @@
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/ons",
       "sourceTimeLabel": "6 آذر",
-      "pageTime": "2026-11-29 01:14:25",
-      "fetchedAt": "2026-11-29T01:17:34.288077+00:00",
+      "pageTime": "2026-11-29 10:20:44",
+      "fetchedAt": "2026-11-29T10:25:41.871387+00:00",
       "status": "ok"
     }
   },
@@ -1729,6 +1729,16 @@
         "source": "TGJU",
         "unit": "IRT",
         "finalObservedAt": "2026-11-27T02:11:43.094754+00:00"
+      },
+      {
+        "date": "2026-11-28",
+        "open": 294000.0,
+        "low": 293000.0,
+        "high": 299010.0,
+        "close": 298700.0,
+        "source": "TGJU",
+        "unit": "IRT",
+        "finalObservedAt": "2026-11-29T10:25:41.693103+00:00"
       }
     ],
     "ounce": [
@@ -2564,11 +2574,5 @@
       }
     ]
   },
-  "errors": [
-    {
-      "asset": "dollar",
-      "kind": "history",
-      "error": "ValueError"
-    }
-  ]
+  "errors": []
 }
