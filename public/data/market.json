@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T10:25:38.064985+00:00",
+  "updatedAt": "2026-11-29T19:14:45.228073+00:00",
   "quotes": {
-    "dollar": {
-      "value": 298701.0,
-      "previous": 298700.0,
-      "unit": "IRT",
-      "source": "TGJU",
-      "url": "https://www.tgju.org/profile/price_dollar_rl",
-      "sourceTimeLabel": "13:48:46",
-      "pageTime": "2026-11-29 10:23:44",
-      "fetchedAt": "2026-11-29T10:25:39.854434+00:00",
-      "status": "ok"
-    },
     "gold": {
-      "value": 26560300.0,
+      "value": 26606200.0,
       "previous": 26560300.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/geram18",
-      "sourceTimeLabel": "13:47:37",
-      "pageTime": "2026-11-29 10:20:18",
-      "fetchedAt": "2026-11-29T10:25:40.058234+00:00",
+      "sourceTimeLabel": "19:59:56",
+      "pageTime": "2026-11-29 19:11:16",
+      "fetchedAt": "2026-11-29T19:14:46.596381+00:00",
+      "status": "ok"
+    },
+    "dollar": {
+      "value": 298970.0,
+      "previous": 298700.0,
+      "unit": "IRT",
+      "source": "TGJU",
+      "url": "https://www.tgju.org/profile/price_dollar_rl",
+      "sourceTimeLabel": "17:09:57",
+      "pageTime": "2026-11-29 19:09:58",
+      "fetchedAt": "2026-11-29T19:14:46.610080+00:00",
       "status": "ok"
     },
     "ounce": {
@@ -31,8 +31,8 @@
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/ons",
       "sourceTimeLabel": "6 آذر",
-      "pageTime": "2026-11-29 10:20:44",
-      "fetchedAt": "2026-11-29T10:25:41.871387+00:00",
+      "pageTime": "2026-11-29 19:13:40",
+      "fetchedAt": "2026-11-29T19:14:47.811256+00:00",
       "status": "ok"
     }
   },
