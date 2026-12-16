@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T05:10:44.071649+00:00",
+  "updatedAt": "2026-12-16T01:13:31.010772+00:00",
   "quotes": {
     "dollar": {
-      "value": 285200.0,
-      "previous": 285200.0,
+      "value": 285500.0,
+      "previous": 285500.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/price_dollar_rl",
-      "sourceTimeLabel": "23 آذر",
-      "pageTime": "2026-12-15 05:06:34",
-      "fetchedAt": "2026-12-15T05:10:45.474674+00:00",
+      "sourceTimeLabel": "24 آذر",
+      "pageTime": "2026-12-16 01:08:49",
+      "fetchedAt": "2026-12-16T01:13:32.806647+00:00",
       "status": "ok"
     },
     "gold": {
-      "value": 24624600.0,
-      "previous": 24624600.0,
+      "value": 24800100.0,
+      "previous": 24800100.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/geram18",
-      "sourceTimeLabel": "23 آذر",
-      "pageTime": "2026-12-15 05:08:00",
-      "fetchedAt": "2026-12-15T05:10:45.477375+00:00",
+      "sourceTimeLabel": "24 آذر",
+      "pageTime": "2026-12-16 01:06:34",
+      "fetchedAt": "2026-12-16T01:13:32.832546+00:00",
       "status": "ok"
     },
     "ounce": {
-      "value": 3705.1,
-      "previous": 3664.61,
+      "value": 3694.39,
+      "previous": 3711.14,
       "unit": "USD/oz",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/ons",
-      "sourceTimeLabel": "08:36:45",
-      "pageTime": "2026-12-15 05:08:04",
-      "fetchedAt": "2026-12-15T05:10:46.668256+00:00",
+      "sourceTimeLabel": "04:39:20",
+      "pageTime": "2026-12-16 01:11:31",
+      "fetchedAt": "2026-12-16T01:13:34.501470+00:00",
       "status": "ok"
     }
   },
@@ -1024,6 +1024,16 @@
         "low": 24612200.0,
         "high": 25570700.0,
         "close": 24624600.0,
+        "source": "TGJU",
+        "unit": "IRT",
+        "finalObservedAt": "2026-12-16T01:13:32.808670+00:00"
+      },
+      {
+        "date": "2026-12-15",
+        "open": 24625800.0,
+        "low": 24584500.0,
+        "high": 25094600.0,
+        "close": 24800100.0,
         "source": "TGJU",
         "unit": "IRT"
       }
@@ -2018,6 +2028,15 @@
         "source": "TGJU",
         "unit": "IRT",
         "finalObservedAt": "2026-12-15T05:10:46.660569+00:00"
+      },
+      {
+        "date": "2026-12-15",
+        "open": 285090.0,
+        "low": 283300.0,
+        "high": 288680.0,
+        "close": 285500.0,
+        "source": "TGJU",
+        "unit": "IRT"
       }
     ],
     "ounce": [
@@ -2980,6 +2999,15 @@
         "source": "TGJU",
         "unit": "USD/oz",
         "finalObservedAt": "2026-12-15T05:10:47.490011+00:00"
+      },
+      {
+        "date": "2026-12-15",
+        "open": 3666.47,
+        "low": 3655.44,
+        "high": 3725.99,
+        "close": 3711.14,
+        "source": "TGJU",
+        "unit": "USD/oz"
       }
     ]
   },
