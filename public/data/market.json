@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:53:14.545166+00:00",
+  "updatedAt": "2026-12-17T16:36:49.918784+00:00",
   "quotes": {
-    "dollar": {
-      "value": 286870.0,
-      "previous": 287500.0,
-      "unit": "IRT",
-      "source": "TGJU",
-      "url": "https://www.tgju.org/profile/price_dollar_rl",
-      "sourceTimeLabel": "13:10:17",
-      "pageTime": "2026-12-17 09:46:49",
-      "fetchedAt": "2026-12-17T09:53:16.104577+00:00",
-      "status": "ok"
-    },
     "gold": {
-      "value": 25150000.0,
+      "value": 25140800.0,
       "previous": 25057700.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/geram18",
-      "sourceTimeLabel": "13:19:17",
-      "pageTime": "2026-12-17 09:51:13",
-      "fetchedAt": "2026-12-17T09:53:16.111435+00:00",
+      "sourceTimeLabel": "16:59:56",
+      "pageTime": "2026-12-17 16:35:08",
+      "fetchedAt": "2026-12-17T16:36:51.223266+00:00",
+      "status": "ok"
+    },
+    "dollar": {
+      "value": 286500.0,
+      "previous": 287500.0,
+      "unit": "IRT",
+      "source": "TGJU",
+      "url": "https://www.tgju.org/profile/price_dollar_rl",
+      "sourceTimeLabel": "16:59:58",
+      "pageTime": "2026-12-17 16:36:07",
+      "fetchedAt": "2026-12-17T16:36:51.228027+00:00",
       "status": "ok"
     },
     "ounce": {
-      "value": 3683.58,
+      "value": 3674.9,
       "previous": 3649.01,
       "unit": "USD/oz",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/ons",
-      "sourceTimeLabel": "13:19:13",
-      "pageTime": "2026-12-17 09:48:47",
-      "fetchedAt": "2026-12-17T09:53:17.900909+00:00",
+      "sourceTimeLabel": "20:03:06",
+      "pageTime": "2026-12-17 16:33:16",
+      "fetchedAt": "2026-12-17T16:36:54.009994+00:00",
       "status": "ok"
     }
   },
@@ -3039,7 +3039,8 @@
         "high": 3711.62,
         "close": 3647.42,
         "source": "TGJU",
-        "unit": "USD/oz"
+        "unit": "USD/oz",
+        "finalObservedAt": "2026-12-17T16:36:53.926889+00:00"
       }
     ]
   },
