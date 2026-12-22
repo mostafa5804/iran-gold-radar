@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T18:58:45.312225+00:00",
+  "updatedAt": "2026-12-22T01:27:11.693614+00:00",
   "quotes": {
     "gold": {
       "value": 25184700.0,
-      "previous": 24838400.0,
+      "previous": 25184700.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/geram18",
-      "sourceTimeLabel": "19:58:58",
-      "pageTime": "2026-12-21 18:56:06",
-      "fetchedAt": "2026-12-21T18:58:46.525379+00:00",
+      "sourceTimeLabel": "30 آذر",
+      "pageTime": "2026-12-22 01:24:38",
+      "fetchedAt": "2026-12-22T01:27:13.250649+00:00",
       "status": "ok"
     },
     "dollar": {
       "value": 290090.0,
-      "previous": 287290.0,
+      "previous": 290090.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/price_dollar_rl",
-      "sourceTimeLabel": "19:58:54",
-      "pageTime": "2026-12-21 18:55:19",
-      "fetchedAt": "2026-12-21T18:58:46.529614+00:00",
+      "sourceTimeLabel": "30 آذر",
+      "pageTime": "2026-12-22 01:22:31",
+      "fetchedAt": "2026-12-22T01:27:13.263819+00:00",
       "status": "ok"
     },
     "ounce": {
       "value": 3645.55,
-      "previous": 3654.53,
+      "previous": 3645.55,
       "unit": "USD/oz",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/ons",
-      "sourceTimeLabel": "13:59:32",
-      "pageTime": "2026-12-21 18:49:03",
-      "fetchedAt": "2026-12-21T18:58:47.525699+00:00",
+      "sourceTimeLabel": "30 آذر",
+      "pageTime": "2026-12-22 01:21:33",
+      "fetchedAt": "2026-12-22T01:27:15.151423+00:00",
       "status": "ok"
     }
   },
@@ -2119,6 +2119,16 @@
         "source": "TGJU",
         "unit": "IRT",
         "finalObservedAt": "2026-12-21T02:07:27.990461+00:00"
+      },
+      {
+        "date": "2026-12-21",
+        "open": 288000.0,
+        "low": 288000.0,
+        "high": 291300.0,
+        "close": 290090.0,
+        "source": "TGJU",
+        "unit": "IRT",
+        "finalObservedAt": "2026-12-22T01:27:15.064197+00:00"
       }
     ],
     "ounce": [
