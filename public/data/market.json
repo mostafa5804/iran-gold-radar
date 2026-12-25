@@ -1,18 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T22:56:58.123973+00:00",
+  "updatedAt": "2026-12-25T03:08:55.063028+00:00",
   "quotes": {
-    "dollar": {
-      "value": 289710.0,
-      "previous": 289710.0,
-      "unit": "IRT",
-      "source": "TGJU",
-      "url": "https://www.tgju.org/profile/price_dollar_rl",
-      "sourceTimeLabel": "3 دی",
-      "pageTime": "2026-12-24 22:55:31",
-      "fetchedAt": "2026-12-24T22:56:59.696117+00:00",
-      "status": "ok"
-    },
     "gold": {
       "value": 24931400.0,
       "previous": 24931400.0,
@@ -20,8 +9,19 @@
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/geram18",
       "sourceTimeLabel": "3 دی",
-      "pageTime": "2026-12-24 22:54:24",
-      "fetchedAt": "2026-12-24T22:56:59.821376+00:00",
+      "pageTime": "2026-12-25 03:04:35",
+      "fetchedAt": "2026-12-25T03:08:56.125615+00:00",
+      "status": "ok"
+    },
+    "dollar": {
+      "value": 289710.0,
+      "previous": 289710.0,
+      "unit": "IRT",
+      "source": "TGJU",
+      "url": "https://www.tgju.org/profile/price_dollar_rl",
+      "sourceTimeLabel": "3 دی",
+      "pageTime": "2026-12-25 03:06:31",
+      "fetchedAt": "2026-12-25T03:08:56.126202+00:00",
       "status": "ok"
     },
     "ounce": {
@@ -31,8 +31,8 @@
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/ons",
       "sourceTimeLabel": "02:09:18",
-      "pageTime": "2026-12-24 22:55:23",
-      "fetchedAt": "2026-12-24T22:57:01.121675+00:00",
+      "pageTime": "2026-12-25 03:04:23",
+      "fetchedAt": "2026-12-25T03:08:57.228645+00:00",
       "status": "ok"
     }
   },
@@ -2159,6 +2159,16 @@
         "source": "TGJU",
         "unit": "IRT",
         "finalObservedAt": "2026-12-23T02:22:08.794482+00:00"
+      },
+      {
+        "date": "2026-12-24",
+        "open": 289940.0,
+        "low": 288700.0,
+        "high": 290500.0,
+        "close": 289710.0,
+        "source": "TGJU",
+        "unit": "IRT",
+        "finalObservedAt": "2026-12-25T03:08:57.294198+00:00"
       }
     ],
     "ounce": [
