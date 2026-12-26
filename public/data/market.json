@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T03:02:37.250246+00:00",
+  "updatedAt": "2026-12-26T10:01:28.691184+00:00",
   "quotes": {
     "dollar": {
-      "value": 289710.0,
+      "value": 287900.0,
       "previous": 289710.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/price_dollar_rl",
-      "sourceTimeLabel": "3 دی",
-      "pageTime": "2026-12-26 02:59:50",
-      "fetchedAt": "2026-12-26T03:02:41.276899+00:00",
+      "sourceTimeLabel": "13:25:17",
+      "pageTime": "2026-12-26 09:57:18",
+      "fetchedAt": "2026-12-26T10:01:31.322035+00:00",
       "status": "ok"
     },
     "gold": {
-      "value": 24931400.0,
+      "value": 24903300.0,
       "previous": 24931400.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/geram18",
-      "sourceTimeLabel": "3 دی",
-      "pageTime": "2026-12-26 03:01:25",
-      "fetchedAt": "2026-12-26T03:02:41.348593+00:00",
+      "sourceTimeLabel": "13:24:21",
+      "pageTime": "2026-12-26 09:58:33",
+      "fetchedAt": "2026-12-26T10:01:31.323669+00:00",
       "status": "ok"
     },
     "ounce": {
@@ -31,8 +31,8 @@
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/ons",
       "sourceTimeLabel": "4 دی",
-      "pageTime": "2026-12-26 02:59:33",
-      "fetchedAt": "2026-12-26T03:02:42.557879+00:00",
+      "pageTime": "2026-12-26 09:52:52",
+      "fetchedAt": "2026-12-26T10:01:32.207339+00:00",
       "status": "ok"
     }
   },
@@ -3239,7 +3239,8 @@
         "high": 3638.64,
         "close": 3638.64,
         "source": "TGJU",
-        "unit": "USD/oz"
+        "unit": "USD/oz",
+        "finalObservedAt": "2026-12-26T10:01:32.141181+00:00"
       }
     ]
   },
