@@ -1,38 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T19:48:56.302200+00:00",
+  "updatedAt": "2026-12-27T23:56:26.578276+00:00",
   "quotes": {
     "dollar": {
       "value": 285770.0,
-      "previous": 286200.0,
+      "previous": 285770.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/price_dollar_rl",
-      "sourceTimeLabel": "19:59:57",
-      "pageTime": "2026-12-27 19:47:19",
-      "fetchedAt": "2026-12-27T19:48:58.033002+00:00",
+      "sourceTimeLabel": "6 دی",
+      "pageTime": "2026-12-27 23:51:47",
+      "fetchedAt": "2026-12-27T23:56:28.559504+00:00",
       "status": "ok"
     },
     "gold": {
       "value": 24630200.0,
-      "previous": 24679100.0,
+      "previous": 24630200.0,
       "unit": "IRT",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/geram18",
-      "sourceTimeLabel": "19:59:58",
-      "pageTime": "2026-12-27 19:44:45",
-      "fetchedAt": "2026-12-27T19:48:58.044347+00:00",
+      "sourceTimeLabel": "6 دی",
+      "pageTime": "2026-12-27 23:54:09",
+      "fetchedAt": "2026-12-27T23:56:28.791595+00:00",
       "status": "ok"
     },
     "ounce": {
-      "value": 3638.64,
+      "value": 3624.51,
       "previous": 3638.64,
       "unit": "USD/oz",
       "source": "TGJU",
       "url": "https://www.tgju.org/profile/ons",
-      "sourceTimeLabel": "4 دی",
-      "pageTime": "2026-12-27 19:44:25",
-      "fetchedAt": "2026-12-27T19:48:59.482001+00:00",
+      "sourceTimeLabel": "03:23:21",
+      "pageTime": "2026-12-27 23:54:09",
+      "fetchedAt": "2026-12-27T23:56:30.213112+00:00",
       "status": "ok"
     }
   },
@@ -2199,6 +2199,15 @@
         "source": "TGJU",
         "unit": "IRT",
         "finalObservedAt": "2026-12-27T00:50:43.198251+00:00"
+      },
+      {
+        "date": "2026-12-27",
+        "open": 286400.0,
+        "low": 285000.0,
+        "high": 287420.0,
+        "close": 285770.0,
+        "source": "TGJU",
+        "unit": "IRT"
       }
     ],
     "ounce": [
